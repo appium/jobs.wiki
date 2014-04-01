@@ -47,3 +47,5 @@ In 2012 we were chosen by Facebook to become the first company worldwide to laun
 Through our continued year on year growth, strategic partnerships with Tropicana Casinos, Caesars, News Corp and the 2013 acquisition of Virgin Games, Gamesys is now considered as one of the most influential online gaming companies in the world (eGaming Review Power 50).
 
 The opening of our New Jersey office and the launch of our Tropicana and Virgin Casino sites in November 2013; and the release of Virgin Poker in January 2014 are just some of our latest ventures.
+
+To apply please email us [here](mailto:alex.shepherd@gamesys.co.uk)
