@@ -1,4 +1,4 @@
-## Mobile QA Engineer
+### Mobile QA Engineer
 
 Here at Gamesys we are currently looking for a QA Tester to join our Mobile and Multi-Device team to work on the multitude of applications and products we have in development for iOS, Android etc. We've been implementing Appium since its begining and are in fact major contributors to it's product development. Although you dont need to have used it yet we'd like it if you have head of it.
 
@@ -8,7 +8,7 @@ Among your many attributes you are self-starter who is comfortable with a rapidl
 
 You will test our products using a variety of manual testing techniques and also provide input to help improve our current automation testing.
 
-## Responsibilities 
+### Responsibilities 
 
 Test our existing products across multiple ventures
 Collaborate with various stakeholders to deliver the feature you are working on
@@ -17,7 +17,7 @@ Help define our testing process and drive automation.
 Ensure the team meets its sprint commitments.
 Collaborate with others to deliver the best possible games, platforms and products- e.g. Producers, Developers, Architects, Statisticians.
  
-## Requirements (some of all of the following) 
+### Requirements (some of all of the following) 
 
 Solid experience testing iOS and Android applications
 Be able to pick up additional tasks outside the core specialism to meet team commitments
@@ -27,7 +27,7 @@ Java/AS3/Javascript experience
 Automation experience (e.g. Selenium, TestNG, Cucumber) would be an advantage, but is not essential.
 Appium would be great!
  
-## Benefits 
+### Benefits 
 
 The salary is dependent upon experience
 Excellent Annual Bonus
@@ -36,7 +36,7 @@ Three times salary, death in service insurance
 Subsidised Gym Membership
 Long Term Bonus Scheme
 
-## About Us
+### About Us
 
 The Gamesys Group was founded in 2001 by Noel Hayden and a small team of developers with the aim of building one of the world’s most successful online entertainment businesses.  13 years on, we are now over 900 people strong and still growing with our headquarters based in Central London. 
 
