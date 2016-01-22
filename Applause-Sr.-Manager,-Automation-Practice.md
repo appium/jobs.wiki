@@ -6,7 +6,7 @@ Applause has a full-time role as Sr. Manager, Automation Practice (East), for so
 * Management Skills – You communicate effectively with customers & teams, delegate and allocate responsibilities efficiently to manage projects end-to-end.
 * Leadership – You understand that leadership is about motivating people and building a team environment where tasks are accomplished on time with high quality. It can mean many things depending on the situation including but not limited to getting your hands dirty, understanding the needs of your team and removing any roadblocks, setting the proper tone for the team, or leading by doing.
 
-If you or someone you know would be a great fit for this role please use the link to apply directly for the role. Otherwise, feel free to contact me at stagalog@applause.com.
+If you or someone you know would be a great fit for this role please use this [link](https://app.jobvite.com/j?cj=oqZs2fwD&s=linkedin) to apply directly for the role. Otherwise, feel free to contact me at stagalog@applause.com.
 
 Thanks!
 Sylvio Tagalog
